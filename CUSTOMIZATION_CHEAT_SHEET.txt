@@ -1,0 +1,416 @@
+/*
+═══════════════════════════════════════════════════════════════════
+  CUSTOMIZATION CHEAT SHEET - Sound Engineer Portfolio
+═══════════════════════════════════════════════════════════════════
+*/
+
+HOW TO EDIT FILES
+═════════════════════════════════════════════════════════════════
+
+1. RIGHT-CLICK on file → "Open with" → Notepad/VS Code
+2. Make changes
+3. Press Ctrl+S to save
+4. Refresh browser (F5) to see changes
+
+
+FIND & REPLACE IN TEXT EDITOR
+═════════════════════════════════════════════════════════════════
+
+Ctrl+H = Find & Replace
+- Helps change multiple things at once
+Example: Replace all "Amal Johnson" with your name
+
+
+QUICK CUSTOMIZATIONS
+═════════════════════════════════════════════════════════════════
+
+1. CHANGE HERO NAME AND TITLE
+─────────────────────────────
+File: index.html
+Line: 50-52
+
+FIND:
+    <h1 class="hero-title">Amal Johnson</h1>
+    <p class="hero-subtitle">Sound Engineer & Audio Producer</p>
+
+REPLACE WITH:
+    <h1 class="hero-title">YOUR NAME HERE</h1>
+    <p class="hero-subtitle">Your Professional Title</p>
+
+
+2. UPDATE STUDIO/BRAND NAME
+─────────────────────────────
+File: index.html
+Line: 23 (navbar)
+Line: 86 (about bio)
+
+FIND:
+    <span>Amal Sound Lab</span>
+
+REPLACE WITH:
+    <span>Your Studio Name</span>
+
+
+3. CHANGE ACCENT COLORS (Most Important!)
+──────────────────────────────────────────
+File: style.css
+Lines: 7-15
+
+CURRENT:
+    --primary-dark: #0a0e27;
+    --secondary-blue: #00d4ff;
+    --accent-purple: #a78bfa;
+
+POPULAR COLOR COMBINATIONS:
+
+Option A - Blue & Cyan:
+    --primary-dark: #000a1a;
+    --secondary-blue: #0099ff;
+    --accent-purple: #00d4ff;
+
+Option B - Purple & Magenta:
+    --primary-dark: #1a0033;
+    --secondary-blue: #9933ff;
+    --accent-purple: #ff0099;
+
+Option C - Teal & Green:
+    --primary-dark: #001a1a;
+    --secondary-blue: #00ffcc;
+    --accent-purple: #33ff99;
+
+Option D - Red & Orange:
+    --primary-dark: #330000;
+    --secondary-blue: #ff3333;
+    --accent-purple: #ff9900;
+
+Option E - Minimal Grayscale:
+    --primary-dark: #111111;
+    --secondary-blue: #cccccc;
+    --accent-purple: #999999;
+
+
+4. CHANGE TEXT IN ABOUT SECTION
+─────────────────────────────────
+File: index.html
+Lines: 180-215
+
+CURRENT:
+    <p>Hi! I'm Amal Johnson, a passionate sound engineer with 
+    over 5 years of professional experience...</p>
+
+REPLACE WITH:
+    <p>Hi! I'm [YOUR NAME], a passionate sound engineer with 
+    over [X] years of professional experience...</p>
+
+
+5. MODIFY BACKGROUND IMAGES
+──────────────────────────────
+File: index.html
+Search for: <img src="https://images.unsplash.com/
+
+CURRENT:
+    <img src="https://images.unsplash.com/photo-XXXXX?w=500&h=300&fit=crop">
+
+REPLACE WITH YOUR OWN:
+Method A - Use different Unsplash photo:
+    https://unsplash.com → Find image → Get photo ID → 
+    Replace XXXXX in URL
+
+Method B - Use local image file:
+    1. Save image to deego folder as: "project1.jpg"
+    2. Replace URL with: <img src="./project1.jpg">
+
+
+6. UPDATE CONTACT INFORMATION
+──────────────────────────────
+File: index.html
+Lines: 530-545
+
+FIND:
+    <a href="mailto:amal@soundlab.com">amal@soundlab.com</a>
+    <a href="tel:+1-555-0123">+1 (555) 0123</a>
+    <p>San Francisco, CA</p>
+
+REPLACE WITH:
+    <a href="mailto:your-email@example.com">your-email@example.com</a>
+    <a href="tel:+1-555-1234">+1 (555) 1234</a>
+    <p>Your City, State</p>
+
+
+7. CHANGE SOCIAL MEDIA LINKS
+──────────────────────────────
+File: index.html
+Lines: 62-66 (hero section)
+Lines: 590-594 (footer)
+
+FIND:
+    <a href="#" title="YouTube">
+    <a href="#" title="Instagram">
+    <a href="#" title="SoundCloud">
+    <a href="#" title="LinkedIn">
+
+REPLACE WITH:
+    <a href="https://youtube.com/@yourchannelname" title="YouTube">
+    <a href="https://instagram.com/yourusername" title="Instagram">
+    <a href="https://soundcloud.com/yourprofile" title="SoundCloud">
+    <a href="https://linkedin.com/in/yourprofile" title="LinkedIn">
+
+
+8. EDIT SERVICE DESCRIPTIONS
+───────────────────────────────
+File: index.html
+Lines: 250-310
+
+CURRENT SERVICES:
+1. Mixing
+2. Mastering
+3. Sound Design
+4. Audio Production
+5. Music Production
+6. Live Audio Setup
+
+HOW TO EDIT:
+- Change service title
+- Edit description text
+- Change icon (see Font Awesome icons list)
+
+EXAMPLE - Change Mixing description:
+    <h3>Mixing</h3>
+    <p>Professional mixing for stereo and surround sound...</p>
+
+TO:
+    <h3>Podcast Production</h3>
+    <p>Complete podcast production including recording, editing...</p>
+
+
+9. UPDATE PROJECT PORTFOLIO
+─────────────────────────────
+File: index.html
+Lines: 315-450
+
+Each project has:
+- Image: <img src="...">
+- Title: <h3>Project Title</h3>
+- Type: <p class="project-type">Type | Genre</p>
+- Description: <p class="project-description">...</p>
+- Tags: <span>#Tag1</span>
+
+EXAMPLE - Edit first project:
+
+FIND:
+    <h3>Ambient Mix Session</h3>
+    <p class="project-type">Mixing | Ambient Electronic</p>
+    <p class="project-description">Atmospheric mixing work...</p>
+
+REPLACE WITH:
+    <h3>Your Project Title</h3>
+    <p class="project-type">Your Type | Your Genre</p>
+    <p class="project-description">Your project description...</p>
+
+
+10. MODIFY TESTIMONIALS
+────────────────────────
+File: index.html
+Lines: 455-515
+
+Each testimonial has:
+- Star rating: <i class="fas fa-star"></i>
+- Quote: <p class="testimonial-text">...</p>
+- Author name: <p class="author-name">Name</p>
+- Author title: <p class="author-title">Title</p>
+- Author image: <img src="...">
+
+EXAMPLE:
+
+FIND:
+    <p class="testimonial-text">
+        "Amal's mixing expertise completely transformed our album..."
+    </p>
+    <p class="author-name">Sarah Martinez</p>
+    <p class="author-title">Music Producer</p>
+
+REPLACE WITH:
+    <p class="testimonial-text">
+        "Your testimonial quote from happy client..."
+    </p>
+    <p class="author-name">Client Name</p>
+    <p class="author-title">Client Title</p>
+
+
+11. CHANGE STATISTICS (About Section)
+──────────────────────────────────────
+File: index.html
+Lines: 215-240
+
+CURRENT:
+    <h4>150+</h4>
+    <p>Projects Completed</p>
+    
+    <h4>50+</h4>
+    <p>Happy Clients</p>
+    
+    <h4>8+</h4>
+    <p>Industry Awards</p>
+    
+    <h4>24/7</h4>
+    <p>Support Available</p>
+
+REPLACE WITH YOUR STATS:
+    <h4>123</h4>
+    <p>Your Stat 1</p>
+    etc.
+
+
+12. MODIFY SECTION TITLES
+─────────────────────────
+File: index.html
+
+CURRENT TITLES:
+- Line 161: "About Me"
+- Line 244: "Services"
+- Line 296: "Featured Projects"
+- Line 450: "Client Testimonials"
+- Line 520: "Get In Touch"
+
+CHANGE TO YOUR PREFERRED TITLES
+(Example: "Our Services" instead of "Services")
+
+
+13. UPDATE FORM PLACEHOLDERS
+─────────────────────────────
+File: index.html
+Lines: 560-575
+
+CURRENT:
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+
+To add placeholder text:
+    <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+
+
+ADVANCED CUSTOMIZATIONS
+═════════════════════════════════════════════════════════════════
+
+1. ENABLE REAL EMAIL SUBMISSION
+────────────────────────────────
+File: script.js
+Lines: 210-225
+
+1. Uncomment the fetch() code block
+2. Replace "YOUR-EMAIL@example.com" with your email
+3. Sign up at formsubmit.co for free
+4. Test by submitting form
+
+
+2. ADD DARK/LIGHT MODE TOGGLE
+──────────────────────────────
+File: script.js (add at end)
+
+    const toggleTheme = () => {
+        const root = document.documentElement;
+        const isDark = root.style.getPropertyValue('--primary-dark') === '#0a0e27';
+        
+        if (isDark) {
+            root.style.setProperty('--primary-dark', '#ffffff');
+            root.style.setProperty('--text-white', '#0a0e27');
+            localStorage.setItem('theme', 'light');
+        } else {
+            root.style.setProperty('--primary-dark', '#0a0e27');
+            root.style.setProperty('--text-white', '#ffffff');
+            localStorage.setItem('theme', 'dark');
+        }
+    };
+
+
+3. CHANGE ANIMATION SPEED
+──────────────────────────
+File: style.css
+Line: 13
+
+CURRENT:
+    --transition: all 0.3s ease;
+
+MAKE FASTER:
+    --transition: all 0.15s ease;
+
+MAKE SLOWER:
+    --transition: all 0.6s ease;
+
+
+4. MODIFY SCROLL ANIMATION DELAY
+─────────────────────────────────
+File: script.js
+Line: 50
+
+CURRENT:
+    const delay = index * 100;
+
+INCREASE DELAY (slower cascade):
+    const delay = index * 200;
+
+DECREASE DELAY (faster cascade):
+    const delay = index * 50;
+
+
+5. CHANGE RESPONSIVE BREAKPOINTS
+─────────────────────────────────
+File: style.css
+Search: @media (max-width:
+
+CURRENT BREAKPOINTS:
+- 1024px (tablet)
+- 768px (mobile)
+- 480px (small mobile)
+
+To change desktop → tablet at 1400px:
+    @media (max-width: 1400px) {
+
+
+TESTING CHECKLIST
+═════════════════════════════════════════════════════════════════
+
+Before going live, test:
+
+□ Open index.html - page loads correctly
+□ Scroll down - animations fade in smoothly
+□ Hover buttons - colors and glow effects work
+□ Click navigation - smooth scrolling works
+□ Resize window - hamburger menu appears below 768px
+□ Fill contact form - validation works
+□ Mobile view - layout adjusts properly (F12 → toggle device)
+□ All links - go to correct sections
+□ Social icons - point to correct URLs
+□ Images - all load correctly
+□ Text - all personalized with your info
+
+
+COMMON FILE SIZES
+═════════════════════════════════════════════════════════════════
+
+Normal range:
+- index.html: 10-15 KB
+- style.css: 12-18 KB
+- script.js: 10-15 KB
+- Total: 32-48 KB
+
+If files are much larger:
+- Remove unused styles
+- Delete commented code
+- Optimize images
+
+
+AFTER DEPLOYING
+═════════════════════════════════════════════════════════════════
+
+1. Test on different browsers
+2. Test on different devices
+3. Check Google PageSpeed Insights
+4. Add Google Analytics (optional)
+5. Submit to search engines
+6. Share with network
+
+
+═══════════════════════════════════════════════════════════════════
+For detailed customization help, see README.md
+═══════════════════════════════════════════════════════════════════

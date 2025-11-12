@@ -1,0 +1,320 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    HOW TO CHANGE THE HERO IMAGE
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ WHAT WAS CHANGED
+───────────────────────────────────────────────────────────────────────────────
+The waveform animation on the right side of the hero section has been replaced
+with a professional background image that displays your profile picture or
+studio photo.
+
+The image now has:
+  ✓ Beautiful shadow/glow effect around the image
+  ✓ Smooth fade-in animation on page load
+  ✓ Scale-up hover effect when you mouse over it
+  ✓ Rounded corners for modern look
+  ✓ Responsive sizing (adjusts to all screen sizes)
+
+
+📸 CURRENT IMAGE
+───────────────────────────────────────────────────────────────────────────────
+Currently using: High-quality music studio photo from Unsplash
+URL: https://images.unsplash.com/photo-1511379938547-c1f69b13d835?w=500&h=600&fit=crop
+
+
+🔄 HOW TO CHANGE THE IMAGE
+───────────────────────────────────────────────────────────────────────────────
+
+METHOD 1: USE A DIFFERENT UNSPLASH IMAGE (Easiest - Free)
+──────────────────────────────────────────────────────────
+
+1. Go to https://unsplash.com
+2. Search for: "music production", "sound engineer", "studio", etc.
+3. Click on an image you like
+4. Note the photo ID (in the URL)
+5. Open index.html in text editor
+6. Find the line: <img src="https://images.unsplash.com/photo-XXXXX...
+7. Replace XXXXX with the new photo ID
+8. Save and refresh browser
+
+EXAMPLE:
+  Current: photo-1511379938547-c1f69b13d835
+  New: photo-1470225620780-dba8ba36b745
+  
+  Result: https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&h=600&fit=crop
+
+
+METHOD 2: USE YOUR OWN LOCAL IMAGE (Your personal photo)
+──────────────────────────────────────────────────────────
+
+1. Save your image file in the deego folder
+   - Name it something simple: "deego-profile.jpg" or "deego-studio.png"
+   - Recommended size: 500x600 pixels or similar ratio
+
+2. Open index.html in text editor
+
+3. Find this line:
+   <img src="https://images.unsplash.com/photo-1511379938547-c1f69b13d835?w=500&h=600&fit=crop" alt="Deego Francis Sound Engineer" class="hero-image">
+
+4. Replace with:
+   <img src="./deego-profile.jpg" alt="Deego Francis Sound Engineer" class="hero-image">
+
+5. Save and refresh browser
+
+IMPORTANT: 
+  - Use ./ before the filename to reference local file
+  - Supported formats: JPG, PNG, WEBP, GIF
+  - Keep file size under 500 KB for fast loading
+
+
+METHOD 3: USE AN EXTERNAL IMAGE URL (Any online image)
+────────────────────────────────────────────────────
+
+1. Find image URL from any website
+2. Open index.html in text editor
+3. Replace the src URL with your image URL
+
+Example:
+  <img src="https://your-image-hosting.com/your-image.jpg" alt="Deego Francis Sound Engineer" class="hero-image">
+
+Services you can use:
+  ├─ Unsplash: https://unsplash.com (Free)
+  ├─ Pexels: https://pexels.com (Free)
+  ├─ Pixabay: https://pixabay.com (Free)
+  ├─ Imgur: https://imgur.com (Free)
+  └─ Any website with image URLs
+
+
+🖼️ RECOMMENDED IMAGES FOR SOUND ENGINEER
+───────────────────────────────────────────────────────────────────────────────
+
+Great image types:
+  ✓ Your professional headshot
+  ✓ You in the studio
+  ✓ Studio equipment close-up
+  ✓ Audio mixing board
+  ✓ Microphone in cool lighting
+  ✓ You with headphones
+  ✓ Studio setup/workspace
+  ✓ Any professional audio-related photo
+
+Search terms on Unsplash:
+  • "sound engineer"
+  • "music production"
+  • "recording studio"
+  • "audio equipment"
+  • "microphone professional"
+  • "sound mixing"
+  • "music studio setup"
+
+
+🎨 CUSTOMIZE THE IMAGE STYLING
+───────────────────────────────────────────────────────────────────────────────
+
+If you want to adjust how the image looks, open style.css and modify:
+
+Find section: .hero-image (around line 298-311)
+
+Current CSS:
+  .hero-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;           ← Corner roundness
+    object-fit: cover;
+    box-shadow: 0 0 40px var(--glow-blue), 
+                0 0 80px var(--glow-purple);    ← Glow effect
+    animation: slideInRight 0.8s ease;
+    transition: var(--transition);
+  }
+
+
+CUSTOMIZATION OPTIONS:
+
+1. CHANGE CORNER ROUNDNESS:
+   border-radius: 20px;  → Change to any pixel value
+   
+   Options:
+     border-radius: 0px;        (Sharp corners)
+     border-radius: 50%;        (Circular)
+     border-radius: 20px;       (Rounded - current)
+     border-radius: 50px;       (Very rounded)
+
+2. CHANGE GLOW EFFECT (Make it stronger or weaker):
+   
+   Current:
+     box-shadow: 0 0 40px var(--glow-blue), 
+                 0 0 80px var(--glow-purple);
+   
+   Stronger glow:
+     box-shadow: 0 0 60px var(--glow-blue), 
+                 0 0 120px var(--glow-purple);
+   
+   Weaker glow:
+     box-shadow: 0 0 20px var(--glow-blue), 
+                 0 0 40px var(--glow-purple);
+   
+   No glow:
+     box-shadow: none;
+
+3. CHANGE HOVER EFFECT (What happens on mouse over):
+   
+   Current:
+     transform: scale(1.05);  (Image grows 5%)
+   
+   Options:
+     transform: scale(1.02);  (Subtle)
+     transform: scale(1.10);  (Large zoom)
+     transform: translateY(-10px);  (Move up)
+     transform: rotate(5deg);  (Slight rotation)
+
+4. CHANGE IMAGE POSITION/SIZING:
+   
+   Add these properties to .hero-image:
+   
+     width: 400px;          (Fixed width)
+     height: 500px;         (Fixed height)
+     position: relative;
+     left: 50px;            (Move right)
+     top: 20px;             (Move down)
+
+
+📱 RESPONSIVE IMAGE SIZING
+───────────────────────────────────────────────────────────────────────────────
+
+On mobile devices, the image automatically:
+  ✓ Stacks below the text on small screens
+  ✓ Reduces size to fit screen
+  ✓ Maintains aspect ratio
+  ✓ Shows at full width with padding
+
+No additional changes needed - it's already responsive!
+
+
+🔍 QUICK REFERENCE - Image URLs by Source
+───────────────────────────────────────────────────────────────────────────────
+
+UNSPLASH EXAMPLE URLs:
+  https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&h=600&fit=crop
+  https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500&h=600&fit=crop
+  https://images.unsplash.com/photo-1511379938547-c1f69b13d835?w=500&h=600&fit=crop
+  https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=500&h=600&fit=crop
+
+How to find more:
+  1. Go to unsplash.com
+  2. Search for your interest
+  3. Click image
+  4. Copy the URL from your browser
+  5. Add ?w=500&h=600&fit=crop to the end
+
+PEXELS EXAMPLE URLs:
+  https://images.pexels.com/photos/YOUR-ID.jpeg?auto=compress&cs=tinysrgb&w=600
+  
+  Note: Image IDs are different format, just copy the full URL
+
+
+✅ STEP-BY-STEP EXAMPLE
+───────────────────────────────────────────────────────────────────────────────
+
+Let's say you found a perfect studio image on Unsplash:
+
+1. Go to unsplash.com
+2. Search for "music studio"
+3. Click on an image you like
+4. URL in browser: unsplash.com/photos/ABC123DEF456
+5. Full image URL: https://images.unsplash.com/photo-ABC123DEF456
+6. Add parameters: ?w=500&h=600&fit=crop
+
+7. Open index.html in text editor
+8. Find line with: <img src="https://images.unsplash.com/photo-1511379938547-c1f69b13d835...
+9. Replace entire src with: src="https://images.unsplash.com/photo-ABC123DEF456?w=500&h=600&fit=crop"
+10. Save (Ctrl+S)
+11. Refresh browser (F5 or Ctrl+R)
+12. Done! New image displays with glow effect!
+
+
+📊 IMAGE SIZES
+───────────────────────────────────────────────────────────────────────────────
+
+Recommended dimensions:
+  Width: 400-600 pixels
+  Height: 500-800 pixels (portrait-ish)
+  
+File size:
+  Keep under 200 KB for fast loading
+  Unsplash URLs are optimized automatically
+  
+Format:
+  JPG - Best for photos (usually smaller file)
+  PNG - Best for transparency (larger file)
+  WEBP - Modern format (smallest file)
+
+
+🎬 ANIMATION SETTINGS
+───────────────────────────────────────────────────────────────────────────────
+
+The image has two animations:
+
+1. LOAD ANIMATION (When page first loads):
+   animation: slideInRight 0.8s ease;
+   
+   This makes the image slide in from the right when page loads.
+   
+   To disable: animation: none;
+   To make faster: animation: slideInRight 0.4s ease;
+   To make slower: animation: slideInRight 1.5s ease;
+
+2. HOVER ANIMATION (When you mouse over):
+   The image grows slightly (scale 1.05 = 5% larger)
+   
+   To make it zoom more: transform: scale(1.15);
+   To remove hover effect: .hero-image:hover { transform: none; }
+
+
+⚡ PERFORMANCE TIPS
+───────────────────────────────────────────────────────────────────────────────
+
+For best performance:
+  ✓ Use Unsplash images (already optimized)
+  ✓ Keep local images under 200 KB
+  ✓ Use JPG for photos (smaller than PNG)
+  ✓ Images should be 500-600px wide
+  ✓ Don't upload huge 10 MB files
+
+Image optimization tools:
+  • TinyJPG: https://tinyjpg.com (compress images)
+  • ImageOptim: https://imageoptim.com (Mac)
+  • FileOptimizer: https://nikkhokkho.sourceforge.io (Windows)
+
+
+🚀 QUICK CHANGES
+───────────────────────────────────────────────────────────────────────────────
+
+Change image URL:
+  File: index.html, line 66
+  Find: <img src="..."
+  Change: src="YOUR-NEW-IMAGE-URL"
+
+Make glow stronger:
+  File: style.css, line 305
+  Change: box-shadow: 0 0 40px... 
+  To: box-shadow: 0 0 60px...
+
+Remove hover zoom:
+  File: style.css, line 313
+  Find: .hero-image:hover { transform: scale(1.05); }
+  Change to: .hero-image:hover { transform: scale(1); }
+
+Change corner style:
+  File: style.css, line 302
+  Find: border-radius: 20px;
+  Change to: border-radius: 50%; (for circle)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ DONE! Your hero section now features a professional image with cool effects!
+
+Test it: Open index.html in browser and scroll to top. You should see the image
+slide in smoothly with a neon glow effect. Hover over it to see it zoom!
+
+═══════════════════════════════════════════════════════════════════════════════
