@@ -11,6 +11,11 @@ STEP 1: OPEN THE WEBSITE
 3. Select "Open with" → Chrome (or your browser)
 4. The website will load in your browser!
 
+NOTE: To use your own hero image (right-side):
+1. Create a folder named `assets` inside the project directory if it doesn't exist.
+2. Place your image file there and name it `hero-right.jpg` (full path: `assets/hero-right.jpg`).
+3. The CSS uses that file as the right-side background. The HTML also references the same path as a fallback.
+
 
 STEP 2: TEST FEATURES
 ────────────────────────────────────────────────────────────────

@@ -269,18 +269,18 @@ function setupProjectPlayButtons() {
 function showNotification(message) {
   const notification = document.createElement("div");
   notification.style.cssText = `
-        position: fixed;
-        top: 100px;
-        left: 50%;
-        transform: translateX(-50%);
-        background: linear-gradient(135deg, #00d4ff, #a78bfa);
-        color: #0a0e27;
-        padding: 15px 30px;
-        border-radius: 50px;
-        font-weight: 600;
-        z-index: 2000;
-        box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
-        animation: slideDown 0.3s ease;
+    position: fixed;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, var(--secondary-blue), var(--accent-purple));
+    color: var(--primary-dark);
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    z-index: 2000;
+    box-shadow: 0 0 20px rgba(214,161,91,0.18);
+    animation: slideDown 0.3s ease;
     `;
   notification.textContent = message;
 
@@ -495,7 +495,7 @@ document.querySelectorAll(".btn").forEach((button) => {
  */
 document.querySelectorAll("a, button, input, textarea").forEach((element) => {
   element.addEventListener("focus", function () {
-    this.style.outline = "2px solid #00d4ff";
+    this.style.outline = "2px solid var(--secondary-blue)";
     this.style.outlineOffset = "2px";
   });
 

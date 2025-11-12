@@ -6,16 +6,17 @@
 
 /* ---- ROOT & VARIABLES ---- */
 :root {
-  --primary-dark: #0a0e27;
-  --primary-darker: #050810;
-  --secondary-blue: #00d4ff;
-  --accent-purple: #a78bfa;
-  --text-white: #ffffff;
-  --text-light: #c9c9c9;
-  --text-muted: #888888;
-  --border-color: #1a1f3a;
-  --glow-blue: rgba(0, 212, 255, 0.3);
-  --glow-purple: rgba(167, 139, 250, 0.3);
+  /* Warm palette derived from provided studio photo */
+  --primary-dark: #0f0a07; /* deep warm near-black */
+  --primary-darker: #060402; /* darker for text on accents */
+  --secondary-blue: #d6a15b; /* warm amber accent (keeps var name for compatibility) */
+  --accent-purple: #8b5e3c; /* warm brown accent used as gradient pair */
+  --text-white: #fbf7f2; /* warm off-white for text */
+  --text-light: #e6dccf; /* lighter warm gray for secondary text */
+  --text-muted: #b99d83; /* muted warm tone */
+  --border-color: #3b2f25; /* subtle warm border */
+  --glow-blue: rgba(214, 161, 91, 0.16); /* amber glow */
+  --glow-purple: rgba(139, 94, 60, 0.12); /* soft brown glow */
   --transition: all 0.3s ease;
 }
 
@@ -213,17 +214,17 @@ body {
   position: relative;
   overflow: hidden;
   margin-top: 60px;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  top: -50%;
-  right: -20%;
-  width: 600px;
-  height: 600px;
-  background: radial-gradient(circle, var(--glow-purple) 0%, transparent 70%);
-  border-radius: 50%;
+  .testimonial-card {
+    background: linear-gradient(
+      135deg,
+      rgba(214, 161, 91, 0.03),
+      rgba(139, 94, 60, 0.03)
+    );
+    border: 1px solid var(--border-color);
+    padding: 30px;
+    border-radius: 12px;
+    transition: var(--transition);
+  }
   animation: float 6s ease-in-out infinite;
   z-index: 0;
 }
@@ -300,21 +301,29 @@ body {
   align-items: center;
   position: relative;
   z-index: 1;
-}
-
-.hero-image {
-  max-width: 100%;
-  height: auto;
+    background-image: linear-gradient(
+        to left,
+        rgba(15, 10, 7, 0),
+        rgba(15, 10, 7, 0.55)
+      ),
+      url("./assets/kun.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center right;
+  min-height: 420px;
   border-radius: 20px;
-  object-fit: cover;
-  box-shadow: 0 0 40px var(--glow-blue), 0 0 80px var(--glow-purple);
-  animation: slideInRight 0.8s ease;
-  transition: var(--transition);
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
 }
 
-.hero-image:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 50px var(--glow-blue), 0 0 100px var(--glow-purple);
+/* Hide inline hero-image if present (we now use background) */
+.hero-image {
+  display: none;
+}
+
+/* If waveform is present, hide it to avoid clashing with image */
+.waveform-animation {
+  display: none;
 }
 
 @keyframes slideInRight {
@@ -398,7 +407,7 @@ body {
    ============================================ */
 .about {
   padding: 100px 20px;
-  background: linear-gradient(180deg, var(--primary-dark) 0%, #0f1334 100%);
+  background: linear-gradient(180deg, var(--primary-dark) 0%, #140d0a 100%);
 }
 
 .about-content {
@@ -448,7 +457,7 @@ body {
 }
 
 .stat-card {
-  background: rgba(167, 139, 250, 0.1);
+  background: rgba(139, 94, 60, 0.06);
   border: 1px solid var(--border-color);
   padding: 30px;
   border-radius: 10px;
@@ -457,7 +466,7 @@ body {
 }
 
 .stat-card:hover {
-  background: rgba(0, 212, 255, 0.1);
+  background: rgba(214, 161, 91, 0.08);
   border-color: var(--secondary-blue);
   transform: translateY(-10px);
   box-shadow: 0 0 20px var(--glow-blue);
@@ -490,8 +499,8 @@ body {
 .service-card {
   background: linear-gradient(
     135deg,
-    rgba(0, 212, 255, 0.05),
-    rgba(167, 139, 250, 0.05)
+    rgba(214, 161, 91, 0.04),
+    rgba(139, 94, 60, 0.03)
   );
   border: 1px solid var(--border-color);
   padding: 40px;
@@ -512,7 +521,7 @@ body {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(0, 212, 255, 0.1),
+    rgba(214, 161, 91, 0.06),
     transparent
   );
   transition: left 0.5s ease;
@@ -586,7 +595,7 @@ body {
   width: 100%;
   height: 250px;
   overflow: hidden;
-  background: linear-gradient(135deg, #1a1f3a, #0a0e27);
+  background: linear-gradient(135deg, #2a1f18, #140d0a);
 }
 
 .project-image img {
@@ -606,7 +615,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 212, 255, 0.2);
+  background: rgba(214, 161, 91, 0.12);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -670,7 +679,7 @@ body {
 }
 
 .project-tags span {
-  background: rgba(0, 212, 255, 0.1);
+  background: rgba(214, 161, 91, 0.06);
   color: var(--secondary-blue);
   padding: 5px 12px;
   border-radius: 20px;
@@ -694,8 +703,8 @@ body {
 .testimonial-card {
   background: linear-gradient(
     135deg,
-    rgba(0, 212, 255, 0.05),
-    rgba(167, 139, 250, 0.05)
+    rgba(214, 161, 91, 0.03),
+    rgba(139, 94, 60, 0.03)
   );
   border: 1px solid var(--border-color);
   padding: 30px;
@@ -756,7 +765,7 @@ body {
    ============================================ */
 .contact {
   padding: 100px 20px;
-  background: linear-gradient(180deg, var(--primary-dark) 0%, #0f1334 100%);
+  background: linear-gradient(180deg, var(--primary-dark) 0%, #140d0a 100%);
 }
 
 .contact-content {
@@ -796,7 +805,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(0, 212, 255, 0.1);
+  background: rgba(214, 161, 91, 0.08);
   border-radius: 50%;
   color: var(--secondary-blue);
   flex-shrink: 0;
@@ -852,7 +861,7 @@ body {
 .form-group textarea:focus {
   outline: none;
   border-color: var(--secondary-blue);
-  background: rgba(0, 212, 255, 0.05);
+  background: rgba(214, 161, 91, 0.04);
   box-shadow: 0 0 15px var(--glow-blue);
 }
 
@@ -917,7 +926,7 @@ body {
 .footer-social a:hover {
   border-color: var(--secondary-blue);
   color: var(--secondary-blue);
-  background: rgba(0, 212, 255, 0.1);
+  background: rgba(214, 161, 91, 0.06);
 }
 
 /* ============================================

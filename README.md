@@ -77,6 +77,10 @@ deego/
    - **Safari**: If on macOS
    - **Edge**: Windows default
 
+Note about the hero image:
+
+- The site now uses a right-aligned hero image in the hero graphic area. To use your own image, place it in the project under `assets/hero-right.jpg` (create the `assets` folder if it doesn't exist) or update the path in `style.css` (`.hero-graphic { background-image: url('./assets/hero-right.jpg') }`).
+
 #### Step 2: View Live Changes (Optional - Use Live Server)
 
 If you have **VS Code** installed:
